@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 406 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 407 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -131,6 +131,7 @@ _Syntax highlighting, language servers, formatters and editor plugins._
 - [Bloodier](https://github.com/onurceri/bloodier) - Unofficial VS Code support with a code formatter and Test Explorer.
 - [Fleam Code Editor](https://github.com/anartz/Blood-Ide) - Native code editor for Blood with autocompletion, inline errors and one-key check, test and run.
 - [openidea-blood](https://github.com/distortriver/openidea-blood) - OpenIDEA plugin with highlighting, structure view, file icons, LSP and gutter test runs.
+- [vein.code](https://github.com/californiaAlmonds/vein-code) - Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
 
