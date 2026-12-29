@@ -2550,5 +2550,12 @@
   "url": "https://github.com/Levi1Queda/blood-wayland",
   "cat": "platform",
   "desc": "Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI."
+ },
+ {
+  "name": "Blood Repos",
+  "url": "https://github.com/k1lgor/blood-repos",
+  "cat": "directories",
+  "desc": "Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters.",
+  "demo": "https://bloodrepos.dev"
  }
 ]
