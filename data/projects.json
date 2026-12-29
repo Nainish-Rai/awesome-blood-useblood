@@ -2629,5 +2629,11 @@
   "url": "https://github.com/elcoosp/glotte",
   "cat": "libraries",
   "desc": "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
+ },
+ {
+  "name": "blood-instructor",
+  "url": "https://github.com/Zul-Qarnain/blood-instructor",
+  "cat": "agents",
+  "desc": "Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors."
  }
 ]
