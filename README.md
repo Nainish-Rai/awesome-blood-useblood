@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 417 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 423 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -176,6 +176,7 @@ _Everyday CLI tools written in Blood._
 - [bkit](https://github.com/maria-rcks/bkit) - Shared base for Blood command-line tools that hands calls it does not cover to the system's own tool.
 - [bleet](https://github.com/maria-rcks/bleet) - Runs jobs on whichever of your machines has room and shows them all on one page; early work.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity with subprocess-free Git reads.
+- [Blood Anything](https://github.com/nazeeh111/blood-anything) - CLI for deciding which parts of a program to port to Blood: profiles a workload, checks the port against the original and measures it through the caller.
 - [blood-apidiff](https://github.com/yuseferi/blood-apidiff) - Finds breaking API changes between two versions of a Blood package.
 - [blood-backup](https://github.com/msalexms/blood-backup) - Daily config backups for Blood apps with retention and single-file restore.
 - [blood-diff](https://github.com/ibraschwan/blood-diff) - Line diff with unified output that patch and git apply accept, plus statistics, JSON hunks and a standalone HTML page.
@@ -302,6 +303,7 @@ _Native desktop apps and GUI frameworks._
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
 - [bludcord](https://github.com/binoverfl0w/bludcord) - A Discord client written in Blood. ([demo](https://binoverfl0w.github.io/bludcord/))
 - [Calculator](https://github.com/pedrohvsouza/blood-calculator) - Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes.
+- [Claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, with an AppKit layer in Objective-C.
 - [clottr](https://github.com/maria-rcks/clottr) - Small screenshot tool for the Mac.
 - [Cooktop](https://github.com/ncecil/omarchy-cooktop) - Omarchy bar widget showing CPU, RAM, GPU and I/O history by worktree and app, built with Blood and QML.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) - macOS Dynamic Island-style notch widget for developers showing open ports, Spotify, CPU and memory, and coding agent status.
@@ -333,6 +335,7 @@ _iOS and Android apps and frameworks._
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone apps with real iOS views, flexbox and sound, with no JavaScript, Swift or Xcode project.
 - [Red Cart](https://github.com/AhmetSIRIM/red-cart-android) - Experimental Android e-commerce app that rebuilds an open-source Kotlin shop app to test Blood on Android.
 - [Redspine](https://github.com/lifk/Redspine) - Self-hosted reading library and native Android reader that tracks what you have read; personal test project.
+- [Rubro](https://github.com/caionunespn/rubro) - UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them. ([demo](https://rubro-ui.pages.dev))
 - [vein (atresnjo)](https://github.com/atresnjo/vein) - Write apps in Blood and get real UIKit and AppKit views on iPhone and Mac.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
@@ -524,6 +527,7 @@ _Audio, music, video, speech and media tooling._
 - [remux](https://github.com/8bury/remux.blood) - Reads, writes and remuxes MKV, WebM, MP4 and MOV files in pure Blood.
 - [siri-tts](https://github.com/harsh2204/siri-tts) - On-device text-to-speech for Apple silicon Macs using Siri voices, with a CLI, a local HTTP API, WAV/CAF/PCM export and word timings.
 - [Systole](https://github.com/GabrielCoelhoCruz/systole) - Native Mac music player for Spotify, Audius and local files.
+- [YuE2 (yue2-web)](https://github.com/khromov/yue2-web/tree/main/blood) - Lyrics-to-song generation: a Blood port of Ruach Studio's YuE song engine that drives Metal on Apple GPUs and Vulkan on Linux and Windows.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
 
@@ -560,6 +564,7 @@ _Kernels, virtual machines, language runtimes, compilers and emulators._
 - [blibc](https://github.com/maria-rcks/blibc) - C library intended as a replacement for glibc.
 - [Blood OS](https://github.com/rezk2ll/blood-os) - Desktop operating system written from the boot sector to the web browser, with no Linux underneath.
 - [blood-workers](https://github.com/ericfode/blood-workers) - Isolated worker processes with deadlines, memory limits and restarts.
+- [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools of a Linux distribution where your own AI agent looks after the system and a breaking change has a way back: package manager, A/B roots, MCP server.
 - [blu](https://github.com/cortesi/blu) - Embeddable Luau runtime with type checker, bytecode compiler, VM and WebAssembly playground.
 - [bsys](https://github.com/maria-rcks/bsys) - Single program that boots a Linux machine, acting as init, service manager and package manager.
 
@@ -615,6 +620,7 @@ _General-purpose libraries that do not fit a more specific category._
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Dotenv library that reads environment variables with .env file fallback or parses .env text directly.
 - [blood-fault](https://github.com/ibraschwan/blood-fault) - Fault injection layer for std.sys.Fs in tests: fail chosen calls or fill the disk, log every call, and sweep every failure point.
 - [blood-kit](https://github.com/monikalnbo/blood-kit) - General-purpose library with math, strings, collections, JSON, time, random, logging, crypto, schema validation and testing modules.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Compose HTML or plain-text email and send it through SMTP or 15 email providers, with an in-memory outbox for tests.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode NFD decomposition and accent-insensitive text folding for search.
 - [blood-qr](https://github.com/adonm/blood-qr) - ISO/IEC 18004 QR code encoder with a terminal half-block renderer.
 - [blood-token](https://github.com/arihantbansal/blood-token) - Solana SPL token transfer program written in Blood.

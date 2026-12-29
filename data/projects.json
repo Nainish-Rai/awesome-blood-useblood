@@ -2635,5 +2635,42 @@
   "url": "https://github.com/Zul-Qarnain/blood-instructor",
   "cat": "agents",
   "desc": "Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors."
+ },
+ {
+  "name": "Claret",
+  "url": "https://github.com/TylerJNewman/claret",
+  "cat": "desktop",
+  "desc": "Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, with an AppKit layer in Objective-C."
+ },
+ {
+  "name": "YuE2 (yue2-web)",
+  "url": "https://github.com/khromov/yue2-web/tree/main/blood",
+  "cat": "media",
+  "desc": "Lyrics-to-song generation: a Blood port of Ruach Studio's YuE song engine that drives Metal on Apple GPUs and Vulkan on Linux and Windows."
+ },
+ {
+  "name": "Blood Anything",
+  "url": "https://github.com/nazeeh111/blood-anything",
+  "cat": "devtools",
+  "desc": "CLI for deciding which parts of a program to port to Blood: profiles a workload, checks the port against the original and measures it through the caller."
+ },
+ {
+  "name": "blood-mail",
+  "url": "https://github.com/simciudev/blood-mail",
+  "cat": "libraries",
+  "desc": "Compose HTML or plain-text email and send it through SMTP or 15 email providers, with an in-memory outbox for tests."
+ },
+ {
+  "name": "BloodLoss",
+  "url": "https://github.com/LevitateOS/bloodloss",
+  "cat": "systems",
+  "desc": "Tools of a Linux distribution where your own AI agent looks after the system and a breaking change has a way back: package manager, A/B roots, MCP server."
+ },
+ {
+  "name": "Rubro",
+  "url": "https://github.com/caionunespn/rubro",
+  "cat": "mobile",
+  "demo": "https://rubro-ui.pages.dev",
+  "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
  }
 ]
