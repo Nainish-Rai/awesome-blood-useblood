@@ -2557,5 +2557,11 @@
   "cat": "directories",
   "desc": "Dashboard ranking topic:blood repos cross-checked against verified root package.blood and workspace.blood manifests, with sorting and filters.",
   "demo": "https://bloodrepos.dev"
+ },
+ {
+  "name": "BloodKit",
+  "url": "https://github.com/z99wE/BloodKit",
+  "cat": "build",
+  "desc": "CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation."
  }
 ]
