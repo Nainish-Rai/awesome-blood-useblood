@@ -2544,5 +2544,11 @@
   "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
   "cat": "databases",
   "desc": "Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL."
+ },
+ {
+  "name": "blood-wayland",
+  "url": "https://github.com/Levi1Queda/blood-wayland",
+  "cat": "platform",
+  "desc": "Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI."
  }
 ]

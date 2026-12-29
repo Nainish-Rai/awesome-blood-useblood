@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 402 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 403 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -527,6 +527,7 @@ _Bindings and tools for macOS, Linux, Wayland, Windows and hardware._
 
 - [blood-clicks](https://github.com/msalexms/blood-clicks) - Right, middle and side mouse click support for Blood programs on Windows and X11.
 - [blood-filedrop](https://github.com/msalexms/blood-filedrop) - Receives files dropped on a window from Windows Explorer.
+- [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI.
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) - Wayland shared-memory window backend with client-side decorations and a software compositor for Blood's ui package.
 - [blood-winshells](https://github.com/msalexms/blood-winshells) - Finds installed shells on Windows and Linux, including PowerShell, Git Bash and WSL.
 - [bwl](https://github.com/ribelo/bwl) - Pure-Blood Wayland wire codec, protocol codegen, headless compositor and client library.
