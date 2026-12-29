@@ -2674,6 +2674,12 @@
   "desc": "UI components for iOS and Android apps made with Blood Native, copied into your app by a command so that you can edit them."
  },
  {
+  "name": "bleedability",
+  "url": "https://github.com/v2nt/bleedability",
+  "cat": "formats",
+  "desc": "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+ },
+ {
   "name": "Galaxy Link",
   "url": "https://github.com/Nainish-Rai/galaxy-link",
   "cat": "desktop",
