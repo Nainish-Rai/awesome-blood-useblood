@@ -2563,5 +2563,11 @@
   "url": "https://github.com/z99wE/BloodKit",
   "cat": "build",
   "desc": "CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation."
+ },
+ {
+  "name": "blood-bindgen",
+  "url": "https://github.com/DiegoCraft26/blood-bindgen",
+  "cat": "build",
+  "desc": "Generates Blood bindings from a C header, and checks hand-written ones against it."
  }
 ]
