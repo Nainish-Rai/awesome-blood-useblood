@@ -2575,5 +2575,11 @@
   "url": "https://github.com/californiaAlmonds/vein-code",
   "cat": "editors",
   "desc": "Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent)."
+ },
+ {
+  "name": "blood-mysql",
+  "url": "https://github.com/festoinc/blood-mysql",
+  "cat": "databases",
+  "desc": "Pure-Blood MySQL and MariaDB client with TLS 1.3, authentication plugins, typed results and client-side parameter binding."
  }
 ]
